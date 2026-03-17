@@ -1,0 +1,96 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body
+{
+    background: url(./snakebg.png);
+    min-height: 100vh;
+    min-width: 100vw;
+    background-size: 100vw 100vh;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#board
+{
+    border: 2px solid black;
+    background: linear-gradient(rgb(105, 201, 105),rgb(219, 219, 92));
+    width: 80vmin;
+    height: 80vmin;
+    display: grid;
+    border-radius: 20px;
+    grid-template-rows: repeat(18,1fr);
+    grid-template-columns: repeat(18,1fr);
+}
+#scoreBox
+{
+    position: fixed;
+    top: 9px;
+    right: 25px;
+    font-size:40px ;
+    font-weight: bold;
+    text-align: right;
+    z-index: 1000;
+}
+#hiscoreBox
+{
+    position: fixed;
+    top: 40px;
+    right: 25px;
+    font-size:40px ;
+    text-align: right;
+    font-weight: bold;
+}
+.head
+{
+    background-color: rgb(76, 9, 9);
+    border: 2px solid purple;
+    transform: scale(1.02);
+    border-radius: 15px;
+}
+.snake
+{
+    background-color: rgb(27, 77, 82);
+    border: 1px solid white;
+    border-radius: 10px;
+}
+.food
+{
+    background:linear-gradient(red,purple);
+    border: .25vmin solid black;
+    border-radius:50px;
+}
+.gameArea{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.controls
+{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.controls button
+{
+    background-color: rgb(94, 25, 25);
+    color: white;
+    padding: 15px 25px;
+    font-size: 18px;
+    border: 1px solid;
+    border-radius: 18px;
+    cursor: pointer;
+}
+.controls button:hover
+{
+    border: none;
+}
+.controls button:active
+{
+    background-color: gray;
+}
